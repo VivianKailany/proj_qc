@@ -1,6 +1,6 @@
-# Qiskit × Ket: versões, qubits auxiliares e compilação de circuitos multi-controlados (v2)
+# Qiskit × Ket: versões, qubits auxiliares e compilação de circuitos multi-controlados
 
-Projeto de pesquisa (simulador/CPU; sem GPU, cluster, credenciais IBM ou hardware quântico).
+Projeto de pesquisa.
 
 **Pergunta:** como a evolução das versões dos SDKs e a disponibilidade de qubits auxiliares influenciam a eficiência da
 compilação de circuitos multi-controlados? **RQ1** evolução do Qiskit; **RQ2** efeito dos auxiliares (e compromisso portas × qubits);
