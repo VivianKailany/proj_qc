@@ -1,0 +1,65 @@
+{
+  "schema": "2.0",
+  "run_id": "20261208T133015Z_qiskit-2.6.3_ket-0.10.5",
+  "label": "qiskit-2.6.3_ket-0.10.5",
+  "started_utc": "2026-12-08T13:30:15.312244+00:00",
+  "finished_utc": "2026-12-08T13:37:36.160255+00:00",
+  "command": "run_matrix.py --tools qiskit,ket --label qiskit-2.6.3_ket-0.10.5",
+  "invocacoes": [
+    {
+      "command": "run_matrix.py --tools qiskit,ket --label qiskit-2.6.3_ket-0.10.5",
+      "parts": "mc,sweep,qv,qft,equiv",
+      "started_utc": "2026-12-08T13:30:15.312244+00:00"
+    }
+  ],
+  "args": {
+    "tools": "qiskit,ket",
+    "parts": "mc,sweep,qv,qft,equiv",
+    "repeats": null,
+    "quick": false,
+    "label": "qiskit-2.6.3_ket-0.10.5",
+    "out": "C:\\Users\\vivia\\Downloads\\proj_qc\\results\\v2",
+    "from_metadata": null,
+    "resume": null
+  },
+  "environment": {
+    "python": "3.12.10",
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+    "cpu_count": 16,
+    "qiskit": "2.6.3",
+    "ket-lang": "0.10.5",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "seeds": {
+    "circuitos": "deterministicos (sem aleatoriedade); QV: arquivos do Benchpress com semente 12345 no nome; QFT: arquivos fixos",
+    "otimizador": "nao se aplica"
+  },
+  "definicoes": {
+    "cz_count": "portas CZ no circuito de saida (traducao do Qiskit; modo nativo do Ket)",
+    "cnot_count": "portas CNOT na saida do modo de decomposicao do Ket (0 nos demais modos)",
+    "gates_2q": "cz_count + cnot_count (use esta para comparar ferramentas)",
+    "t_compile_s": "Qiskit: estagio de traducao (sem construir o circuito); Ket: Libket decompõe + entrega ao alvo de captura (modo native inclui callbacks Python). Nao inclui simulacao.",
+    "t_sim_s": "so em equivalence.csv: tempo da simulacao de vetor de estado (nao e compilacao)",
+    "aux_reserved": "qubits adicionais DISPONIVEIS ao compilador (Qiskit: qubits extras no circuito; Ket: capacidade)",
+    "aux_used": "qubits alem dos logicos que aparecem em alguma porta do circuito compilado"
+  },
+  "matriz": [
+    "ket_aux",
+    "ket_noaux",
+    "qiskit_aux_hls_cap1",
+    "qiskit_aux_hls_nm3",
+    "qiskit_aux_legacy_recursive",
+    "qiskit_aux_legacy_vchain",
+    "qiskit_noaux"
+  ],
+  "n_linhas_raw": 1940,
+  "n_falhas_nesta_invocacao": 0,
+  "sha256": {
+    "raw.csv": "488537500c672935201d9c67a199b1126a00a4f6a61e0007a29d7d72d1c11c2c",
+    "equivalence.csv": "ab1901d93903ce3abd54d1ccbc8ee15e97ae5cc8913f4fccc626e7615ebec6a7",
+    "run.log": "082c70a629f382f0db86d8199b8d1349d81106ae5218acee8f31ae40469a8e79"
+  },
+  "reproduzir": "python run_matrix.py --from-metadata results/v2/20261208T133015Z_qiskit-2.6.3_ket-0.10.5/metadata.json"
+}

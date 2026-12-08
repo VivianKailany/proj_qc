@@ -1,0 +1,63 @@
+{
+  "schema": "2.0",
+  "run_id": "20261208T135011Z_qiskit-1.2.0",
+  "label": "qiskit-1.2.0",
+  "started_utc": "2026-12-08T13:50:11.255291+00:00",
+  "finished_utc": "2026-12-08T14:15:47.382311+00:00",
+  "command": "run_matrix.py --tools qiskit --repeats 3 --label qiskit-1.2.0",
+  "invocacoes": [
+    {
+      "command": "run_matrix.py --tools qiskit --repeats 3 --label qiskit-1.2.0",
+      "parts": "mc,sweep,qv,qft,equiv",
+      "started_utc": "2026-12-08T13:50:11.255291+00:00"
+    }
+  ],
+  "args": {
+    "tools": "qiskit",
+    "parts": "mc,sweep,qv,qft,equiv",
+    "repeats": 3,
+    "quick": false,
+    "label": "qiskit-1.2.0",
+    "out": "C:\\Users\\vivia\\Downloads\\proj_qc\\results\\v2",
+    "from_metadata": null,
+    "resume": null
+  },
+  "environment": {
+    "python": "3.12.10",
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+    "cpu_count": 16,
+    "qiskit": "1.2.0",
+    "ket-lang": null,
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "seeds": {
+    "circuitos": "deterministicos (sem aleatoriedade); QV: arquivos do Benchpress com semente 12345 no nome; QFT: arquivos fixos",
+    "otimizador": "nao se aplica"
+  },
+  "definicoes": {
+    "cz_count": "portas CZ no circuito de saida (traducao do Qiskit; modo nativo do Ket)",
+    "cnot_count": "portas CNOT na saida do modo de decomposicao do Ket (0 nos demais modos)",
+    "gates_2q": "cz_count + cnot_count (use esta para comparar ferramentas)",
+    "t_compile_s": "Qiskit: estagio de traducao (sem construir o circuito); Ket: Libket decompõe + entrega ao alvo de captura (modo native inclui callbacks Python). Nao inclui simulacao.",
+    "t_sim_s": "so em equivalence.csv: tempo da simulacao de vetor de estado (nao e compilacao)",
+    "aux_reserved": "qubits adicionais DISPONIVEIS ao compilador (Qiskit: qubits extras no circuito; Ket: capacidade)",
+    "aux_used": "qubits alem dos logicos que aparecem em alguma porta do circuito compilado"
+  },
+  "matriz": [
+    "qiskit_aux_hls_cap1",
+    "qiskit_aux_hls_nm3",
+    "qiskit_aux_legacy_recursive",
+    "qiskit_aux_legacy_vchain",
+    "qiskit_noaux"
+  ],
+  "n_linhas_raw": 465,
+  "n_falhas_nesta_invocacao": 0,
+  "sha256": {
+    "raw.csv": "b0cd4c073a85b99fff856d0507e232dab605573b95219ea57c20ed5ff4ffef47",
+    "equivalence.csv": "78b470c14a38d6e68e24a4ccda5c47ab8ae5437855680d69e4b50b07bb5792c5",
+    "run.log": "17efcc39866d372f46ec0719da2f3dc900e2ebc4fb12f464e0de247e5390862a"
+  },
+  "reproduzir": "python run_matrix.py --from-metadata results/v2/20261208T135011Z_qiskit-1.2.0/metadata.json"
+}

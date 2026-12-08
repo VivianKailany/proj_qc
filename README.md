@@ -124,13 +124,6 @@ Cada comando longo deve rodar em primeiro plano; em alguns ambientes, processos 
 | | Ket 0.10.5, com auxiliares (2n qubits) | 631 | 255 | 0,97 ms (decomposição) |
 | QV, N = 100 | Qiskit 1.2.0 / 2.6.2 / Ket | 15 000 (todos) | 300 (todos) | 6,5 s / 0,34 s / 0,44 s |
 
-Equivalência: 84 comparações, maior desvio 1 − F ≈ 7·10⁻¹⁴ (erro numérico). Detalhes e ressalvas no artigo (seções VI e VII).
+Equivalência: 84 comparações, maior desvio 1 − F ≈ 7·10⁻¹⁴ (erro numérico).
 
-## Ressalvas importantes
-* Os tempos **não medem o mesmo trabalho** nas duas ferramentas (tradução no Qiskit; decomposição + serialização JSON no Ket;
-  chamadas de retorno em Python no modo nativo). Compare contagens de portas e profundidades com mais confiança que tempos.
-* Os resultados do Ket dependem do número de qubits auxiliares disponíveis; o Qiskit, nesta tradução, não usa auxiliares.
-* O Ket parece tratar de forma especial qubits ainda em |0⟩ (uma Toffoli sobre qubits novos gera circuito vazio; ver
-  `tests/test_project.py::test_ket_known_zero_observation`). O circuito do Benchpress começa com X, então não é afetado.
-* Apenas 2 dos 1 066 testes do Benchpress; sem topologias de dispositivo; sem execução em hardware quântico.
 

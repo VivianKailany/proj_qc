@@ -1,0 +1,15 @@
+{
+  "schema": "2.0",
+  "tipo": "equivalencia-entre-versoes",
+  "old_run": "20261208T135011Z_qiskit-1.2.0",
+  "new_run": "20261208T133015Z_qiskit-2.6.3_ket-0.10.5",
+  "qiskit_leitor": "2.6.3",
+  "variante": "hadamard (entrada em superposicao), n in {4,6,8}",
+  "n_comparacoes": 75,
+  "menor_fidelidade": 1.000000000000012,
+  "sha256": {
+    "equivalence.csv": "102baae2931668ea4303e5b30b9160baf1eee459d2db121c24b83c7a6eed7d35"
+  },
+  "criado_utc": "2026-12-08T14:34:54.825016+00:00",
+  "command": ".\\cross_version_equivalence.py .\\results\\v2\\20261208T135011Z_qiskit-1.2.0 .\\results\\v2\\20261208T133015Z_qiskit-2.6.3_ket-0.10.5"
+}

@@ -1,0 +1,6 @@
+{
+  "descricao": "Execucoes v2 usadas na analise (analyze_v2.py). Papeis: old = Qiskit antigo; new = Qiskit recente + Ket.",
+  "qiskit_old_run": "20261208T135011Z_qiskit-1.2.0",
+  "main_run": "20261208T133015Z_qiskit-2.6.3_ket-0.10.5",
+  "cross_version_run": "20261208T143433Z_cross-version-equivalence"
+}
