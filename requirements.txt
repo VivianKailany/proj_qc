@@ -1,0 +1,11 @@
+# Ambiente principal (versoes usadas nos resultados reportados)
+qiskit==2.6.3
+ket-lang==0.10.5
+numpy>=2.0
+scipy
+pandas
+matplotlib
+pytest
+pytest-benchmark
+qiskit-ibm-runtime   # so para o harness original do Benchpress
+# Ambiente secundario (Qiskit 1.2.0) e criado por scripts/reproduce_benchpress_original.sh

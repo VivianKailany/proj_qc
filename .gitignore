@@ -1,0 +1,10 @@
+.venv/
+venv_*/
+__pycache__/
+.pytest_cache/
+.bp_work/
+*.aux
+*.log
+*.blg
+*.out
+!results/**/run.log
